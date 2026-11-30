@@ -1,6 +1,6 @@
 [project]
 site_name = "Brainweaver"
-site_url = "https://richelbilderbeek.github.io/Brainweaver/"
+site_url = "https://richelbilderbeek.github.io/BrainWeaver/"
 repo_url = "https://github.com/richelbilderbeek/Brainweaver"
 edit_uri = "blob/main/docs/"
 

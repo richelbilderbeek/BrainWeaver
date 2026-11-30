@@ -3,7 +3,7 @@
 [![Codecov](https://codecov.io/gh/richelbilderbeek/BrainWeaver/branch/main/graph/badge.svg)](https://codecov.io/gh/richelbilderbeek/BrainWeaver)
 
 [Go to the nicely rendered
-website](https://richelbilderbeek.github.io/Brainweaver/).
+website](https://richelbilderbeek.github.io/BrainWeaver/).
 
 BrainWeaver, tool for teacher education, as described in [1].
 
