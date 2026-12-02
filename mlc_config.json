@@ -1,0 +1,5 @@
+{
+  "aliveStatusCodes": [200, 403, 418, 429, 500, 503],
+  "ignorePatterns": [
+  ]
+}
