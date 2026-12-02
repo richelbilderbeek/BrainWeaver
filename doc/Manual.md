@@ -100,7 +100,7 @@ Assumes `n_n` at least being `2`.
 
 Richness is calculated as the equation below (from [1], page 617):
 
-![Richness](Richness.png)
+![Richness](../demos/Richness.png)
 
 where
 
