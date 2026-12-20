@@ -9,5 +9,4 @@ tools](https://richelbilderbeek.github.io/tools/).
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/Brainweaver)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
