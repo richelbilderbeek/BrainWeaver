@@ -24,3 +24,8 @@ codecov
 distro's
 io
 ubuntu
+CI
+GoatCounter
+Zensical
+ID
+GPL
